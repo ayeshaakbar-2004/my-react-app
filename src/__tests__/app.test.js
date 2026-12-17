@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest'
 
 describe('React App Basic Tests', () => {
   it('basic math sanity check', () => {
-    expect(1 + 1).toBe(3)
+    expect(1 + 1).toBe(2)
   })
 
   it('app name is valid', () => {
