@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="2" failures="0" errors="0" time="0.033883989">
+    <testsuite name="src/__tests__/app.test.js" timestamp="2026-12-17T07:36:32.022Z" hostname="ayeshaakbar-VMware-Virtual-Platform" tests="2" failures="0" errors="0" skipped="0" time="0.033883989">
+        <testcase classname="src/__tests__/app.test.js" name="React App Basic Tests &gt; basic math sanity check" time="0.016161881">
+        </testcase>
+        <testcase classname="src/__tests__/app.test.js" name="React App Basic Tests &gt; app name is valid" time="0.002193179">
+        </testcase>
+    </testsuite>
+</testsuites>
